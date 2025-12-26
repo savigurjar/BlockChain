@@ -172,7 +172,7 @@ Step 1: Seed Phrase (BIP-39)
 ┌─────────────────────────────┐
 │ 1. Split entropy into 11-bit│
 │    chunks                   │
-│ 2. Add checksum (error check)│
+│ 2. Add checksum (error check)|
 │ 3. Map chunks → words       │
 └─────────────┬──────────────┘
               │
